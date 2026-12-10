@@ -94,7 +94,7 @@ jobs:
         run: npm run coverage
 
       - name: Run Coveralls
-        uses: coverallsapp/github-action@master
+        uses: coverallsapp/github-action@v1.2.5
         if: startsWith(matrix.node-version, '18.')
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}

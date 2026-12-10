@@ -6,12 +6,15 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-node@v4.4.0'
-        - 'coverallsapp/github-action@master'
+        - 'coverallsapp/github-action@v1.2.5'
         - 'wagoid/commitlint-github-action@v5.5.1'
     '.github/workflows/release-please.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-node@v4.4.0'
         - 'google-github-actions/release-please-action@v4.1.1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v4.4.0':
         ref: 'v4.4.0'
@@ -23,11 +26,16 @@ dependencies:
         commit: 'sha1-49933ea5288caeca8642d1e84afbd3f7d6820020'
         owner_id: 44036562
         repo_id: 189476904
-    'coverallsapp/github-action@master':
-        ref: 'master'
+    'coverallsapp/github-action@v1.2.5':
+        ref: 'v1.2.5'
         commit: 'sha1-09b709cf6a16e30b0808ba050c7a6e8a5ef13f8d'
         owner_id: 16691566
         repo_id: 200696780
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'google-github-actions/release-please-action@v4.1.1':
         ref: 'v4.1.1'
         commit: 'sha1-e4dc86ba9405554aeba3c6bb2d169500e7d3b4ee'
